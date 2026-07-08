@@ -1,0 +1,778 @@
+(omi
+  (identity
+    (sid omi-system)
+    (title "OMI Declarative Self Map")
+    (kind constitutional.self-map)
+    (source "docs/OMI-CONSTITUTIONAL-GEOMETRY.md"))
+  (address
+    (addr omi-system.self)
+    (locator addr128.v0)
+    (binding declaration.self-map.v0))
+  (scope
+    (fs omi)
+    (gs constitution)
+    (rs declaration)
+    (us self-map))
+  (causal-ladder
+    (steps
+      (step
+        (sid canonical-bytes)
+        (order 0)
+        (role substrate)
+        (law "byte identity is preserved before interpretation"))
+      (step
+        (sid admissible-segmentation)
+        (order 1)
+        (role boundary)
+        (law "boundaries define traversal before parsing"))
+      (step
+        (sid declared-structure)
+        (order 2)
+        (role authority)
+        (law "declarations define meaning boundaries"))
+      (step
+        (sid gauge-law)
+        (order 3)
+        (role hearing)
+        (law "gauge defines local transformation over byte-resolved structure"))
+      (step
+        (sid propagation)
+        (order 4)
+        (role wave)
+        (law "waves describe traversal through declared segmented structure"))
+      (step
+        (sid projection)
+        (order 5)
+        (role observation)
+        (law "projection is observed spectrum, not source authority"))
+      (step
+        (sid receipts)
+        (order 6)
+        (role coherence)
+        (law "receipts witness identity, projection, package, and view separately"))
+      (step
+        (sid presentation)
+        (order 7)
+        (role rendering)
+        (law "presentation surfaces projections without rewriting identity"))))
+  (byte-strata
+    (bands
+      (band
+        (sid latent-control-reference)
+        (range "0x00..0x1F")
+        (role "latent control and reference substrate"))
+      (band
+        (sid omicron-boundary)
+        (range "0x20")
+        (role "admissible propagation boundary and first printable separation"))
+      (band
+        (sid operator-aperture)
+        (range "0x21..0x2F")
+        (role "operator, masking, and CONS aperture geometry"))
+      (band
+        (sid measurement-geometry)
+        (range "0x30..0x3F")
+        (role "measurement, digit, and simplex visibility"))
+      (band
+        (sid projection-field)
+        (range "0x40..0x7F")
+        (role "symbolic projection and presentation field"))))
+  (constitutional-laws
+    (laws
+      (law
+        (sid omicron-boundary-law)
+        (statement "0x20 is the admissible threshold between latent structure and observable projection"))
+      (law
+        (sid cons-aperture-law)
+        (statement "CONS is an oriented propagation aperture; car opens and cdr closes traversal"))
+      (law
+        (sid projection-law)
+        (statement "Parsing is projection, not authority"))
+      (law
+        (sid receipt-separation-law)
+        (statement "identity, projection, package, and view receipts remain distinct"))
+      (law
+        (sid propagation-law)
+        (statement "Gauge is local field law; wave is propagation; receipt is coherence witness; projection is observed spectrum"))))
+  (segmentation-planes
+    (planes
+      (plane
+        (sid FS)
+        (role "full world or document scope")
+        (authority structural-coordinate))
+      (plane
+        (sid GS)
+        (role "grouped region or scene scope")
+        (authority structural-coordinate))
+      (plane
+        (sid RS)
+        (role "record, line, path, or statement scope")
+        (authority structural-coordinate))
+      (plane
+        (sid US)
+        (role "unit, token, glyph, or cell scope")
+        (authority structural-coordinate))))
+  (semantic-projection
+    (surface S-P-O-M)
+    (authority derived-triangulation)
+    (source-authority false)
+    (terms
+      (term
+        (sid S)
+        (role subject)
+        (meaning "declared source, node, or identity anchor"))
+      (term
+        (sid P)
+        (role predicate)
+        (meaning "relation, propagation path, or structural edge"))
+      (term
+        (sid O)
+        (role object)
+        (meaning "target, value, resonance point, or terminal state"))
+      (term
+        (sid M)
+        (role modality)
+        (meaning "authority, scope, evidence, and phase condition"))))
+  (message-roles
+    (rule "message is not an authority class")
+    (roles
+      (role
+        (sid declaration)
+        (authority identity_receipt)
+        (phase source))
+      (role
+        (sid event)
+        (authority projection_receipt)
+        (phase impulse))
+      (role
+        (sid packet)
+        (authority package_receipt)
+        (phase transport))
+      (role
+        (sid receipt)
+        (authority coherence-witness)
+        (phase alignment))
+      (role
+        (sid projection)
+        (authority projection_receipt)
+        (phase observation))
+      (role
+        (sid view)
+        (authority view_receipt)
+        (phase presentation))
+      (role
+        (sid trust)
+        (authority identity_receipt)
+        (phase seal))
+      (role
+        (sid narrative)
+        (authority projection_receipt)
+        (phase semantic-resonance))
+      (role
+        (sid carrier)
+        (authority package_receipt)
+        (phase replay-envelope))))
+  (receipt-roles
+    (roles
+      (receipt
+        (sid identity_receipt)
+        (role "declaration authority"))
+      (receipt
+        (sid projection_receipt)
+        (role "readout and reconciliation witness"))
+      (receipt
+        (sid package_receipt)
+        (role "portable serialization witness"))
+      (receipt
+        (sid view_receipt)
+        (role "presentation state"))))
+  (derived-geometries
+    (geometry polyform-cons-reconstruction
+      (kind geometry.derived-doctrine)
+      (rule "A polyform is a metric witness of an admissible CONS chain")
+      (declaration "declarations/polyform-cons-reconstruction.omilisp")
+      (doctrine "docs/PHASE-84-POLYFORM-CONS-RECONSTRUCTION-DOCTRINE.md")))
+  (derived-algebras
+    (algebra orientation-incidence-blackboard
+      (kind algebra.derived-orientation-doctrine)
+      (rule "The blackboard selects an incidence frame and resolves admissibility")
+      (declaration "declarations/orientation-incidence-blackboard.omilisp")
+      (corpus "declarations/trigintaduonion-triads.omilisp")
+      (doctrine "docs/PHASE-85-ORIENTATION-INCIDENCE-BLACKBOARD-DOCTRINE.md")))
+  (runtime-resolvers
+    (resolver network-bootable-runtime-resolver
+      (kind runtime.resolver-doctrine)
+      (rule "The runtime lattice is mutable and local; the declaration lattice remains canonical and replayable")
+      (declaration "declarations/network-bootable-runtime-resolver.omilisp")
+      (doctrine "docs/PHASE-86-NETWORK-BOOTABLE-OMI-RUNTIME-RESOLVER.md")))
+  (runtime-manifests
+    (manifest runtime-channel-manifest
+      (kind runtime.channel-manifest)
+      (rule "Phase 87 names the runtime lattice before the runtime opens it")
+      (declaration "declarations/runtime-channel-manifest.omilisp")
+      (doctrine "docs/PHASE-87-RUNTIME-CHANNEL-MANIFEST-COURT.md")))
+  (adapter-registries
+    (registry distributed-adapter-transport-registry
+      (kind runtime.adapter-transport-registry)
+      (rule "Phase 88 gives OMI peers a transport vocabulary without trusting transport as identity")
+      (declaration "declarations/distributed-adapter-transport-registry.omilisp")
+      (doctrine "docs/PHASE-88-DISTRIBUTED-ADAPTER-TRANSPORT-REGISTRY.md")))
+  (integration-audits
+    (audit raw-binary-decentralized-lattice
+      (kind lattice.integration-audit)
+      (rule "Generalize by integration, not reinvention")
+      (declaration "declarations/raw-binary-decentralized-lattice.omilisp")
+      (doctrine "docs/PHASE-89-RAW-BINARY-DECENTRALIZED-LATTICE-INTEGRATION-AUDIT.md")))
+  (receipt-courts
+    (court raw-binary-chunk-receipt-index
+      (kind lattice.chunk-receipt-index)
+      (rule "Phase 90 makes raw binary shareable by receipt before it becomes networked by protocol")
+      (module "workbench/src/raw_binary_chunk_index.js")
+      (declaration "declarations/raw-binary-chunk-receipt-index.omilisp")
+      (doctrine "docs/PHASE-90-RAW-BINARY-CHUNK-RECEIPT-INDEX.md")))
+  (observer-resolvers
+    (resolver omi-observer-lattice-sitter
+      (kind observer.projection-resolver)
+      (rule "The observer selects an admissible orientation frame and translates boundary structure into receipt-verifiable projections")
+      (declaration "declarations/omi-observer-lattice-sitter.omilisp")
+      (doctrine "docs/PHASE-93-OMI-OBSERVER-LATTICE-SITTER.md")))
+  (semantic-grounding-adapters
+    (adapter wordnet-prolog-semantic-grounding
+      (kind semantic.grounding-adapter)
+      (rule "WordNet and Prolog ground language and logic projections over the OMI CONS lattice; they do not define authority")
+      (declaration "declarations/wordnet-prolog-semantic-grounding.omilisp")
+      (doctrine "docs/PHASE-94-WORDNET-PROLOG-SEMANTIC-GROUNDING-ADAPTER.md")))
+  (transmutator-courts
+    (court omi-transmutator-roundtrip
+      (kind transmutator.roundtrip-court)
+      (rule "The transmutator may change notation, carrier, or projection while preserving declared identity unless it explicitly emits a changed receipt")
+      (module "workbench/src/omi_transmutator.js")
+      (declaration "declarations/omi-transmutator-roundtrip.omilisp")
+      (doctrine "docs/PHASE-95-OMI-TRANSMUTATOR-ROUNDTRIP-COURT.md")))
+  (annotation-lattices
+    (lattice unicode-lexeme-bitmask-annotation-lattice
+      (kind annotation.unicode-bitmask-lattice)
+      (rule "Unicode codepoints are annotation operators, not semantic authority")
+      (module "workbench/src/unicode_annotation_lattice.js")
+      (declaration "declarations/unicode-lexeme-bitmask-annotation-lattice.omilisp")
+      (doctrine "docs/PHASE-96-UNICODE-LEXEME-BITMASK-ANNOTATION-LATTICE.md")))
+  (blackboard-pairing-doctrines
+    (doctrine sixty-four-ion-blackboard-pairing
+      (kind algebra.pairwise-blackboard-doctrine)
+      (rule "The 64-ion surface is the pair-wise notation layer that lets trigintaduonion triads operate as blackboard resolver frames over OMI boundaries")
+      (declaration "declarations/sixty-four-ion-blackboard-pairing.omilisp")
+      (doctrine "docs/PHASE-97-SIXTY-FOUR-ION-BLACKBOARD-PAIRING-DOCTRINE.md")))
+  (closure-coding-courts
+    (court universal-closure-coding
+      (kind coding.universal-closure-law)
+      (rule "A self-delimiting code is a boundary law: it carries not only the value, but the condition under which the value closes")
+      (module "workbench/src/universal_closure_coding.js")
+      (declaration "declarations/universal-closure-coding.omilisp")
+      (doctrine "docs/PHASE-98-UNIVERSAL-CLOSURE-CODING-64-ION-BLACKBOARD.md")))
+  (world-builder-models
+    (model autonomous-world-builder-model
+      (kind world.autonomous-builder-model)
+      (rule "The autonomous world builder may propose world structure, but only receipt-verified declarations are admitted into the world model")
+      (module "workbench/src/autonomous_world_builder.js")
+      (declaration "declarations/autonomous-world-builder-model.omilisp")
+      (doctrine "docs/PHASE-99-AUTONOMOUS-WORLD-BUILDER-MODEL.md")))
+  (world-browser-courts
+    (court autonomous-world-browser-smoke-court
+      (kind world.browser-smoke-court)
+      (rule "The world browser may traverse and project an admitted world, but it cannot mutate world authority")
+      (module "workbench/src/autonomous_world_browser.js")
+      (declaration "declarations/autonomous-world-browser-smoke-court.omilisp")
+      (doctrine "docs/PHASE-100-AUTONOMOUS-WORLD-UX-BROWSER-SMOKE-COURT.md")))
+  (world-renderer-courts
+    (court autonomous-world-live-renderer
+      (kind world.live-renderer)
+      (rule "The live renderer may animate and display an admitted world, but it cannot become the world")
+      (module "workbench/src/autonomous_world_live_renderer.js")
+      (declaration "declarations/autonomous-world-live-renderer.omilisp")
+      (doctrine "docs/PHASE-101-AUTONOMOUS-WORLD-LIVE-RENDERER.md")))
+  (world-interjection-overlays
+    (overlay autonomous-world-interjection-overlay
+      (kind world.interjection-overlay)
+      (rule "An interjection is a projected overlay on an admitted world, not a rewrite of the world's authority")
+      (module "workbench/src/autonomous_world_interjection_overlay.js")
+      (declaration "declarations/autonomous-world-interjection-overlay.omilisp")
+      (doctrine "docs/PHASE-102-AUTONOMOUS-WORLD-INTERJECTION-OVERLAY.md")))
+  (world-overlay-admission-courts
+    (court autonomous-world-overlay-admission-court
+      (kind world.overlay-admission-court)
+      (rule "An overlay may become a candidate edit, but only an admitted declaration can become world history")
+      (module "workbench/src/autonomous_world_overlay_admission.js")
+      (declaration "declarations/autonomous-world-overlay-admission-court.omilisp")
+      (doctrine "docs/PHASE-103-AUTONOMOUS-WORLD-OVERLAY-ADMISSION-COURT.md")))
+  (world-version-history-courts
+    (court autonomous-world-version-history-court
+      (kind world.version-history-court)
+      (rule "World history is not overwritten; it is a receipt-linked chain of admitted declarations")
+      (module "workbench/src/autonomous_world_version_history.js")
+      (declaration "declarations/autonomous-world-version-history-court.omilisp")
+      (doctrine "docs/PHASE-104-AUTONOMOUS-WORLD-VERSION-HISTORY-COURT.md")))
+  (world-merge-reconciliation-courts
+    (court autonomous-world-merge-reconciliation-court
+      (kind world.merge-reconciliation-court)
+      (rule "A merge is a candidate reconciliation between admitted histories; only admission creates the merged world identity")
+      (module "workbench/src/autonomous_world_merge_reconciliation.js")
+      (declaration "declarations/autonomous-world-merge-reconciliation-court.omilisp")
+      (doctrine "docs/PHASE-105-AUTONOMOUS-WORLD-MERGE-RECONCILIATION-COURT.md")))
+  (world-package-sync-courts
+    (court autonomous-world-package-sync-court
+      (kind world.package-sync-court)
+      (rule "A synced world package is transport evidence, not world authority; only receipt verification admits it locally")
+      (module "workbench/src/autonomous_world_package_sync.js")
+      (declaration "declarations/autonomous-world-package-sync-court.omilisp")
+      (doctrine "docs/PHASE-106-AUTONOMOUS-WORLD-PACKAGE-SYNC-COURT.md")))
+  (world-peer-exchange-protocols
+    (protocol autonomous-world-peer-exchange-protocol
+      (kind world.peer-exchange-protocol)
+      (rule "A peer may offer world history, but only local receipt verification admits it")
+      (module "workbench/src/autonomous_world_peer_exchange.js")
+      (declaration "declarations/autonomous-world-peer-exchange-protocol.omilisp")
+      (doctrine "docs/PHASE-107-AUTONOMOUS-WORLD-PEER-EXCHANGE-PROTOCOL.md")))
+  (world-subscription-courts
+    (court autonomous-world-pubsub-subscription-court
+      (kind world.pubsub-subscription-court)
+      (rule "A subscription may request world updates, but only verified exchanged packages become locally admitted history")
+      (module "workbench/src/autonomous_world_subscription_court.js")
+      (declaration "declarations/autonomous-world-pubsub-subscription-court.omilisp")
+      (doctrine "docs/PHASE-108-AUTONOMOUS-WORLD-PUBSUB-SUBSCRIPTION-COURT.md")))
+  (world-live-transport-adapter-courts
+    (court autonomous-world-live-transport-adapter-court
+      (kind world.live-transport-adapter-court)
+      (rule "A live transport may carry offers, but only the declared exchange and receipt-verification courts admit world history")
+      (module "workbench/src/autonomous_world_live_transport_adapter.js")
+      (declaration "declarations/autonomous-world-live-transport-adapter-court.omilisp")
+      (doctrine "docs/PHASE-109-AUTONOMOUS-WORLD-LIVE-TRANSPORT-ADAPTER-COURT.md")))
+  (world-transport-replay-courts
+    (court autonomous-world-transport-replay-court
+      (kind world.transport-replay-court)
+      (rule "A transport log may replay offers, but only receipt verification can replay admission")
+      (module "workbench/src/autonomous_world_transport_replay.js")
+      (declaration "declarations/autonomous-world-transport-replay-court.omilisp")
+      (doctrine "docs/PHASE-110-AUTONOMOUS-WORLD-TRANSPORT-REPLAY-COURT.md")))
+  (world-transport-checkpoint-courts
+    (court autonomous-world-transport-checkpoint-court
+      (kind world.transport-checkpoint-court)
+      (rule "A checkpoint may accelerate replay, but it cannot replace replay verification")
+      (module "workbench/src/autonomous_world_transport_checkpoint.js")
+      (declaration "declarations/autonomous-world-transport-checkpoint-court.omilisp")
+      (doctrine "docs/PHASE-111-AUTONOMOUS-WORLD-TRANSPORT-CHECKPOINT-COURT.md")))
+  (world-transport-compaction-courts
+    (court autonomous-world-transport-compaction-court
+      (kind world.transport-compaction-court)
+      (rule "Compaction may reduce transport evidence size, but it cannot erase the receipts needed to verify history")
+      (module "workbench/src/autonomous_world_transport_compaction.js")
+      (declaration "declarations/autonomous-world-transport-compaction-court.omilisp")
+      (doctrine "docs/PHASE-112-AUTONOMOUS-WORLD-TRANSPORT-COMPACTION-COURT.md")))
+  (world-transport-repair-courts
+    (court autonomous-world-transport-repair-court
+      (kind world.transport-repair-court)
+      (rule "Repair may restore evidence, but only verification restores admissibility")
+      (module "workbench/src/autonomous_world_transport_repair.js")
+      (declaration "declarations/autonomous-world-transport-repair-court.omilisp")
+      (doctrine "docs/PHASE-113-AUTONOMOUS-WORLD-TRANSPORT-REPAIR-COURT.md")))
+  (world-transport-availability-courts
+    (court autonomous-world-transport-availability-court
+      (kind world.transport-availability-court)
+      (rule "Availability may guide repair, but availability is not admissibility")
+      (module "workbench/src/autonomous_world_transport_availability.js")
+      (declaration "declarations/autonomous-world-transport-availability-court.omilisp")
+      (doctrine "docs/PHASE-114-AUTONOMOUS-WORLD-TRANSPORT-AVAILABILITY-COURT.md")))
+  (world-transport-request-scheduler-courts
+    (court autonomous-world-transport-request-scheduler-court
+      (kind world.transport-request-scheduler-court)
+      (rule "A scheduler may choose what to request next, but scheduling is not trust and delivery is not admission")
+      (module "workbench/src/autonomous_world_transport_request_scheduler.js")
+      (declaration "declarations/autonomous-world-transport-request-scheduler-court.omilisp")
+      (doctrine "docs/PHASE-115-AUTONOMOUS-WORLD-TRANSPORT-REQUEST-SCHEDULER-COURT.md")))
+  (surfaces
+    (paths
+      (surface
+        (sid constitutional-geometry)
+        (path "docs/OMI-CONSTITUTIONAL-GEOMETRY.md")
+        (role sovereign-doctrine))
+      (surface
+        (sid ontology)
+        (path "docs/ONTOLOGY.omi")
+        (role vocabulary))
+      (surface
+        (sid rules)
+        (path "docs/RULES.omi")
+        (role normative-constraints))
+      (surface
+        (sid gauge-table)
+        (path "docs/GAUGE_TABLE.omi")
+        (role byte-hearing-table))
+      (surface
+        (sid frames)
+        (path "docs/FRAMES.omi")
+        (role frame-contract))
+      (surface
+        (sid core-principle)
+        (path "docs/CORE-PRINCIPLE.md")
+        (role constitutional-summary))
+      (surface
+        (sid phase-80-messaging-conflict-audit)
+        (path "docs/PHASE-80-MESSAGING-CONFLICT-AUDIT.md")
+        (role conflict-audit))
+      (surface
+        (sid phase-81-propagation-doctrine)
+        (path "docs/PHASE-81-PROPAGATION-DOCTRINE.md")
+        (role propagation-doctrine))
+      (surface
+        (sid phase-82-inclusion-audit)
+        (path "docs/PHASE-82-OPERATOR-BAND-CONS-TRIE-INCLUSION-AUDIT.md")
+        (role inclusion-audit))
+      (surface
+        (sid phase-84-polyform-cons-reconstruction)
+        (path "docs/PHASE-84-POLYFORM-CONS-RECONSTRUCTION-DOCTRINE.md")
+        (role derived-geometry-doctrine))
+      (surface
+        (sid polyform-cons-reconstruction-declaration)
+        (path "declarations/polyform-cons-reconstruction.omilisp")
+        (role derived-geometry-declaration))
+      (surface
+        (sid phase-85-orientation-incidence-blackboard)
+        (path "docs/PHASE-85-ORIENTATION-INCIDENCE-BLACKBOARD-DOCTRINE.md")
+        (role derived-orientation-doctrine))
+      (surface
+        (sid orientation-incidence-blackboard-declaration)
+        (path "declarations/orientation-incidence-blackboard.omilisp")
+        (role derived-orientation-declaration))
+      (surface
+        (sid trigintaduonion-triads-corpus)
+        (path "declarations/trigintaduonion-triads.omilisp")
+        (role canonical-reference-corpus))
+      (surface
+        (sid trigintaduonion-triads-fixture)
+        (path "tests/fixtures/trigintaduonion-triads.tsv")
+        (role source-reference-fixture))
+      (surface
+        (sid phase-86-network-bootable-runtime-resolver)
+        (path "docs/PHASE-86-NETWORK-BOOTABLE-OMI-RUNTIME-RESOLVER.md")
+        (role runtime-resolver-doctrine))
+      (surface
+        (sid network-bootable-runtime-resolver-declaration)
+        (path "declarations/network-bootable-runtime-resolver.omilisp")
+        (role runtime-resolver-declaration))
+      (surface
+        (sid phase-87-runtime-channel-manifest)
+        (path "docs/PHASE-87-RUNTIME-CHANNEL-MANIFEST-COURT.md")
+        (role runtime-channel-manifest-doctrine))
+      (surface
+        (sid runtime-channel-manifest-declaration)
+        (path "declarations/runtime-channel-manifest.omilisp")
+        (role runtime-channel-manifest-declaration))
+      (surface
+        (sid phase-88-distributed-adapter-transport-registry)
+        (path "docs/PHASE-88-DISTRIBUTED-ADAPTER-TRANSPORT-REGISTRY.md")
+        (role adapter-transport-registry-doctrine))
+      (surface
+        (sid distributed-adapter-transport-registry-declaration)
+        (path "declarations/distributed-adapter-transport-registry.omilisp")
+        (role adapter-transport-registry-declaration))
+      (surface
+        (sid phase-89-raw-binary-decentralized-lattice)
+        (path "docs/PHASE-89-RAW-BINARY-DECENTRALIZED-LATTICE-INTEGRATION-AUDIT.md")
+        (role raw-binary-lattice-integration-audit))
+      (surface
+        (sid raw-binary-decentralized-lattice-declaration)
+        (path "declarations/raw-binary-decentralized-lattice.omilisp")
+        (role raw-binary-lattice-integration-declaration))
+      (surface
+        (sid phase-90-raw-binary-chunk-receipt-index)
+        (path "docs/PHASE-90-RAW-BINARY-CHUNK-RECEIPT-INDEX.md")
+        (role raw-binary-chunk-receipt-index-doctrine))
+      (surface
+        (sid raw-binary-chunk-receipt-index-declaration)
+        (path "declarations/raw-binary-chunk-receipt-index.omilisp")
+        (role raw-binary-chunk-receipt-index-declaration))
+      (surface
+        (sid raw-binary-chunk-index-module)
+        (path "workbench/src/raw_binary_chunk_index.js")
+        (role raw-binary-chunk-index-module))
+      (surface
+        (sid phase-91-boundary-geometry-constitution)
+        (path "docs/PHASE-91-BOUNDARY-GEOMETRY-CONSTITUTION.md")
+        (role boundary-geometry-constitution-doctrine))
+      (surface
+        (sid boundary-geometry-constitution-declaration)
+        (path "declarations/boundary-geometry-constitution.omilisp")
+        (role boundary-geometry-constitution-declaration))
+      (surface
+        (sid phase-93-omi-observer-lattice-sitter)
+        (path "docs/PHASE-93-OMI-OBSERVER-LATTICE-SITTER.md")
+        (role observer-lattice-sitter-doctrine))
+      (surface
+        (sid omi-observer-lattice-sitter-declaration)
+        (path "declarations/omi-observer-lattice-sitter.omilisp")
+        (role observer-lattice-sitter-declaration))
+      (surface
+        (sid phase-94-wordnet-prolog-semantic-grounding)
+        (path "docs/PHASE-94-WORDNET-PROLOG-SEMANTIC-GROUNDING-ADAPTER.md")
+        (role semantic-grounding-adapter-doctrine))
+      (surface
+        (sid wordnet-prolog-semantic-grounding-declaration)
+        (path "declarations/wordnet-prolog-semantic-grounding.omilisp")
+        (role semantic-grounding-adapter-declaration))
+      (surface
+        (sid phase-95-omi-transmutator-roundtrip)
+        (path "docs/PHASE-95-OMI-TRANSMUTATOR-ROUNDTRIP-COURT.md")
+        (role transmutator-roundtrip-court-doctrine))
+      (surface
+        (sid omi-transmutator-roundtrip-declaration)
+        (path "declarations/omi-transmutator-roundtrip.omilisp")
+        (role transmutator-roundtrip-court-declaration))
+      (surface
+        (sid omi-transmutator-module)
+        (path "workbench/src/omi_transmutator.js")
+        (role transmutator-roundtrip-module))
+      (surface
+        (sid phase-96-unicode-lexeme-bitmask-annotation-lattice)
+        (path "docs/PHASE-96-UNICODE-LEXEME-BITMASK-ANNOTATION-LATTICE.md")
+        (role unicode-annotation-lattice-doctrine))
+      (surface
+        (sid unicode-lexeme-bitmask-annotation-lattice-declaration)
+        (path "declarations/unicode-lexeme-bitmask-annotation-lattice.omilisp")
+        (role unicode-annotation-lattice-declaration))
+      (surface
+        (sid unicode-annotation-lattice-module)
+        (path "workbench/src/unicode_annotation_lattice.js")
+        (role unicode-annotation-lattice-module))
+      (surface
+        (sid phase-97-sixty-four-ion-blackboard-pairing)
+        (path "docs/PHASE-97-SIXTY-FOUR-ION-BLACKBOARD-PAIRING-DOCTRINE.md")
+        (role blackboard-pairing-doctrine))
+      (surface
+        (sid sixty-four-ion-blackboard-pairing-declaration)
+        (path "declarations/sixty-four-ion-blackboard-pairing.omilisp")
+        (role blackboard-pairing-declaration))
+      (surface
+        (sid phase-98-universal-closure-coding)
+        (path "docs/PHASE-98-UNIVERSAL-CLOSURE-CODING-64-ION-BLACKBOARD.md")
+        (role universal-closure-coding-doctrine))
+      (surface
+        (sid universal-closure-coding-declaration)
+        (path "declarations/universal-closure-coding.omilisp")
+        (role universal-closure-coding-declaration))
+      (surface
+        (sid universal-closure-coding-module)
+        (path "workbench/src/universal_closure_coding.js")
+        (role universal-closure-coding-module))
+      (surface
+        (sid phase-99-autonomous-world-builder-model)
+        (path "docs/PHASE-99-AUTONOMOUS-WORLD-BUILDER-MODEL.md")
+        (role autonomous-world-builder-doctrine))
+      (surface
+        (sid autonomous-world-builder-model-declaration)
+        (path "declarations/autonomous-world-builder-model.omilisp")
+        (role autonomous-world-builder-declaration))
+      (surface
+        (sid autonomous-world-builder-module)
+        (path "workbench/src/autonomous_world_builder.js")
+        (role autonomous-world-builder-module))
+      (surface
+        (sid phase-100-autonomous-world-browser-smoke-court)
+        (path "docs/PHASE-100-AUTONOMOUS-WORLD-UX-BROWSER-SMOKE-COURT.md")
+        (role autonomous-world-browser-smoke-doctrine))
+      (surface
+        (sid autonomous-world-browser-smoke-court-declaration)
+        (path "declarations/autonomous-world-browser-smoke-court.omilisp")
+        (role autonomous-world-browser-smoke-declaration))
+      (surface
+        (sid autonomous-world-browser-module)
+        (path "workbench/src/autonomous_world_browser.js")
+        (role autonomous-world-browser-module))
+      (surface
+        (sid phase-101-autonomous-world-live-renderer)
+        (path "docs/PHASE-101-AUTONOMOUS-WORLD-LIVE-RENDERER.md")
+        (role autonomous-world-live-renderer-doctrine))
+      (surface
+        (sid autonomous-world-live-renderer-declaration)
+        (path "declarations/autonomous-world-live-renderer.omilisp")
+        (role autonomous-world-live-renderer-declaration))
+      (surface
+        (sid autonomous-world-live-renderer-module)
+        (path "workbench/src/autonomous_world_live_renderer.js")
+        (role autonomous-world-live-renderer-module))
+      (surface
+        (sid phase-102-autonomous-world-interjection-overlay)
+        (path "docs/PHASE-102-AUTONOMOUS-WORLD-INTERJECTION-OVERLAY.md")
+        (role autonomous-world-interjection-overlay-doctrine))
+      (surface
+        (sid autonomous-world-interjection-overlay-declaration)
+        (path "declarations/autonomous-world-interjection-overlay.omilisp")
+        (role autonomous-world-interjection-overlay-declaration))
+      (surface
+        (sid autonomous-world-interjection-overlay-module)
+        (path "workbench/src/autonomous_world_interjection_overlay.js")
+        (role autonomous-world-interjection-overlay-module))
+      (surface
+        (sid phase-103-autonomous-world-overlay-admission-court)
+        (path "docs/PHASE-103-AUTONOMOUS-WORLD-OVERLAY-ADMISSION-COURT.md")
+        (role autonomous-world-overlay-admission-doctrine))
+      (surface
+        (sid autonomous-world-overlay-admission-court-declaration)
+        (path "declarations/autonomous-world-overlay-admission-court.omilisp")
+        (role autonomous-world-overlay-admission-declaration))
+      (surface
+        (sid autonomous-world-overlay-admission-module)
+        (path "workbench/src/autonomous_world_overlay_admission.js")
+        (role autonomous-world-overlay-admission-module))
+      (surface
+        (sid phase-104-autonomous-world-version-history-court)
+        (path "docs/PHASE-104-AUTONOMOUS-WORLD-VERSION-HISTORY-COURT.md")
+        (role autonomous-world-version-history-doctrine))
+      (surface
+        (sid autonomous-world-version-history-court-declaration)
+        (path "declarations/autonomous-world-version-history-court.omilisp")
+        (role autonomous-world-version-history-declaration))
+      (surface
+        (sid autonomous-world-version-history-module)
+        (path "workbench/src/autonomous_world_version_history.js")
+        (role autonomous-world-version-history-module))
+      (surface
+        (sid phase-105-autonomous-world-merge-reconciliation-court)
+        (path "docs/PHASE-105-AUTONOMOUS-WORLD-MERGE-RECONCILIATION-COURT.md")
+        (role autonomous-world-merge-reconciliation-doctrine))
+      (surface
+        (sid autonomous-world-merge-reconciliation-court-declaration)
+        (path "declarations/autonomous-world-merge-reconciliation-court.omilisp")
+        (role autonomous-world-merge-reconciliation-declaration))
+      (surface
+        (sid autonomous-world-merge-reconciliation-module)
+        (path "workbench/src/autonomous_world_merge_reconciliation.js")
+        (role autonomous-world-merge-reconciliation-module))
+      (surface
+        (sid phase-106-autonomous-world-package-sync-court)
+        (path "docs/PHASE-106-AUTONOMOUS-WORLD-PACKAGE-SYNC-COURT.md")
+        (role autonomous-world-package-sync-doctrine))
+      (surface
+        (sid autonomous-world-package-sync-court-declaration)
+        (path "declarations/autonomous-world-package-sync-court.omilisp")
+        (role autonomous-world-package-sync-declaration))
+      (surface
+        (sid autonomous-world-package-sync-module)
+        (path "workbench/src/autonomous_world_package_sync.js")
+        (role autonomous-world-package-sync-module))
+      (surface
+        (sid phase-107-autonomous-world-peer-exchange-protocol)
+        (path "docs/PHASE-107-AUTONOMOUS-WORLD-PEER-EXCHANGE-PROTOCOL.md")
+        (role autonomous-world-peer-exchange-doctrine))
+      (surface
+        (sid autonomous-world-peer-exchange-protocol-declaration)
+        (path "declarations/autonomous-world-peer-exchange-protocol.omilisp")
+        (role autonomous-world-peer-exchange-declaration))
+      (surface
+        (sid autonomous-world-peer-exchange-module)
+        (path "workbench/src/autonomous_world_peer_exchange.js")
+        (role autonomous-world-peer-exchange-module))
+      (surface
+        (sid phase-108-autonomous-world-pubsub-subscription-court)
+        (path "docs/PHASE-108-AUTONOMOUS-WORLD-PUBSUB-SUBSCRIPTION-COURT.md")
+        (role autonomous-world-subscription-doctrine))
+      (surface
+        (sid autonomous-world-pubsub-subscription-court-declaration)
+        (path "declarations/autonomous-world-pubsub-subscription-court.omilisp")
+        (role autonomous-world-subscription-declaration))
+      (surface
+        (sid autonomous-world-subscription-module)
+        (path "workbench/src/autonomous_world_subscription_court.js")
+        (role autonomous-world-subscription-module))
+      (surface
+        (sid phase-109-autonomous-world-live-transport-adapter-court)
+        (path "docs/PHASE-109-AUTONOMOUS-WORLD-LIVE-TRANSPORT-ADAPTER-COURT.md")
+        (role autonomous-world-live-transport-adapter-doctrine))
+      (surface
+        (sid autonomous-world-live-transport-adapter-court-declaration)
+        (path "declarations/autonomous-world-live-transport-adapter-court.omilisp")
+        (role autonomous-world-live-transport-adapter-declaration))
+      (surface
+        (sid autonomous-world-live-transport-adapter-module)
+        (path "workbench/src/autonomous_world_live_transport_adapter.js")
+        (role autonomous-world-live-transport-adapter-module))
+      (surface
+        (sid phase-110-autonomous-world-transport-replay-court)
+        (path "docs/PHASE-110-AUTONOMOUS-WORLD-TRANSPORT-REPLAY-COURT.md")
+        (role autonomous-world-transport-replay-doctrine))
+      (surface
+        (sid autonomous-world-transport-replay-court-declaration)
+        (path "declarations/autonomous-world-transport-replay-court.omilisp")
+        (role autonomous-world-transport-replay-declaration))
+      (surface
+        (sid autonomous-world-transport-replay-module)
+        (path "workbench/src/autonomous_world_transport_replay.js")
+        (role autonomous-world-transport-replay-module))
+      (surface
+        (sid phase-111-autonomous-world-transport-checkpoint-court)
+        (path "docs/PHASE-111-AUTONOMOUS-WORLD-TRANSPORT-CHECKPOINT-COURT.md")
+        (role autonomous-world-transport-checkpoint-doctrine))
+      (surface
+        (sid autonomous-world-transport-checkpoint-court-declaration)
+        (path "declarations/autonomous-world-transport-checkpoint-court.omilisp")
+        (role autonomous-world-transport-checkpoint-declaration))
+      (surface
+        (sid autonomous-world-transport-checkpoint-module)
+        (path "workbench/src/autonomous_world_transport_checkpoint.js")
+        (role autonomous-world-transport-checkpoint-module))
+      (surface
+        (sid phase-112-autonomous-world-transport-compaction-court)
+        (path "docs/PHASE-112-AUTONOMOUS-WORLD-TRANSPORT-COMPACTION-COURT.md")
+        (role autonomous-world-transport-compaction-doctrine))
+      (surface
+        (sid autonomous-world-transport-compaction-court-declaration)
+        (path "declarations/autonomous-world-transport-compaction-court.omilisp")
+        (role autonomous-world-transport-compaction-declaration))
+      (surface
+        (sid autonomous-world-transport-compaction-module)
+        (path "workbench/src/autonomous_world_transport_compaction.js")
+        (role autonomous-world-transport-compaction-module))
+      (surface
+        (sid phase-113-autonomous-world-transport-repair-court)
+        (path "docs/PHASE-113-AUTONOMOUS-WORLD-TRANSPORT-REPAIR-COURT.md")
+        (role autonomous-world-transport-repair-doctrine))
+      (surface
+        (sid autonomous-world-transport-repair-court-declaration)
+        (path "declarations/autonomous-world-transport-repair-court.omilisp")
+        (role autonomous-world-transport-repair-declaration))
+      (surface
+        (sid autonomous-world-transport-repair-module)
+        (path "workbench/src/autonomous_world_transport_repair.js")
+        (role autonomous-world-transport-repair-module))
+      (surface
+        (sid phase-114-autonomous-world-transport-availability-court)
+        (path "docs/PHASE-114-AUTONOMOUS-WORLD-TRANSPORT-AVAILABILITY-COURT.md")
+        (role autonomous-world-transport-availability-doctrine))
+      (surface
+        (sid autonomous-world-transport-availability-court-declaration)
+        (path "declarations/autonomous-world-transport-availability-court.omilisp")
+        (role autonomous-world-transport-availability-declaration))
+      (surface
+        (sid autonomous-world-transport-availability-module)
+        (path "workbench/src/autonomous_world_transport_availability.js")
+        (role autonomous-world-transport-availability-module))
+      (surface
+        (sid phase-115-autonomous-world-transport-request-scheduler-court)
+        (path "docs/PHASE-115-AUTONOMOUS-WORLD-TRANSPORT-REQUEST-SCHEDULER-COURT.md")
+        (role autonomous-world-transport-request-scheduler-doctrine))
+      (surface
+        (sid autonomous-world-transport-request-scheduler-court-declaration)
+        (path "declarations/autonomous-world-transport-request-scheduler-court.omilisp")
+        (role autonomous-world-transport-request-scheduler-declaration))
+      (surface
+        (sid autonomous-world-transport-request-scheduler-module)
+        (path "workbench/src/autonomous_world_transport_request_scheduler.js")
+        (role autonomous-world-transport-request-scheduler-module))))
+  (projections
+    (lazy barcode)
+    (greedy chart)
+    (static reconciliation)
+    (animated timeline))
+  (receipts
+    (identity pending)
+    (projection pending)
+    (package pending)
+    (view pending)))

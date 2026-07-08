@@ -1,0 +1,93 @@
+#+TITLE: Layer 10 — Organization (Structure Surface)
+#+AUTHOR: OMI Project
+#+PROPERTY: header-args :exports both
+#+OPTIONS: toc:2
+
+* Layer 10 — Organization (Structure Surface)
+:PROPERTIES:
+:ID:       omi-osi-l10
+:END:
+
+* Modal Tautology
+The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL
+NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and
+"OPTIONAL" in this layer specification are to be interpreted
+as described in RFC 2119.
+
+** S-P-O Definition (with RFC 2119 Modalities)
+
+| Subject | Predicate | Object | MODALITY |
+|---------+-----------+--------+----------|
+| node    | links_to  | node   | SHOULD   |
+| file    | contains  | section| MUST     |
+| concept | references| concept| MAY      |
+
+** Contract (Normative)
+- Input: all lower-layer entities — MUST be valid entities from L1-L9
+- Output: graph structure (links, hierarchy, grouping) — MUST accurately represent inputs
+- Responsibility: arrangement and navigation — MUST NOT introduce new information
+- Constraint: NO transformation, NO interpretation, NO execution — MUST remain passive
+
+** Organization handles:
+- Hierarchy (trees, tries, graphs) — SHOULD preserve structural relationships
+- Naming and addressing — MUST be unique and resolvable
+- Grouping and classification — MAY overlap or be hierarchical
+- Cross-references between layers — MUST maintain layer boundaries
+- Layout in org files — SHOULD follow readability guidelines
+- Navigation paths — MUST be functional and correct
+
+** Organization does NOT:
+- Execute (L3–L5) — MUST NOT perform state transitions
+- Interpret (L7) — MUST NOT assign semantic meaning
+- Transform (L8) — MUST NOT alter structure
+- Translate (L9) — MUST NOT change representation
+
+** Sparse Radix Trie Structure
+The S-P-O system creates a navigable radix trie:
+
+#+BEGIN_EXAMPLE
+  L10-organization.org
+  ├── gauge/transforms/state
+  │   └── [[file:L3-gauge.org::state-transitions]]
+  ├── trace/produces/Γ
+  │   └── [[file:L4-trace.org::operator-sequence]]
+  ├── header/address/trie
+  │   └── [[file:PHASE-20-HEADER-ALGEBRA.org][Phase 20 Header Algebra]]
+  ├── aegean/header/plane
+  │   └── [[file:PHASE-21-AEGEAN-HEADER-PLANE.org][Phase 21 Aegean Header Plane]]
+  ├── braille/resolution/plane
+  │   └── [[file:PHASE-22-BRAILLE-RESOLUTION-PLANE.org][Phase 22 Braille Resolution Plane]]
+  ├── projection/composition/address
+  │   └── [[file:PHASE-23-PROJECTION-COMPOSITION-ADDRESS.org][Phase 23 Projection Composition Address]]
+  ├── omi-lisp/pre-list/geometry
+  │   └── [[file:PHASE-24-OMI-LISP-PRE-LIST-GEOMETRY.org][Phase 24 OMI-LISP Pre-List Geometry]]
+  ├── topological/digit/derivation-law
+  │   └── [[file:PHASE-25-TOPOLOGICAL-DIGIT-DERIVATION-LAW.org][Phase 25 Topological Digit Derivation Law]]
+  ├── projection/lens/space
+  │   └── [[file:PHASE-26-PROJECTION-LENS-SPACE.org][Phase 26 Projection Lens Space]]
+  ├── pre-os/measurement/machine
+  │   └── [[file:PHASE-27-PRE-OS-MEASUREMENT-MACHINE.org][Phase 27 Pre-OS Measurement Machine]]
+  ├── canonical/encoding/law
+  │   └── [[file:PHASE-28-CANONICAL-ENCODING-LAW.org][Phase 28 Canonical Encoding Law]]
+  ├── pre-os/canonical/measurement-law
+  │   └── [[file:PHASE-29-PRE-OS-CANONICAL-MEASUREMENT-LAW.org][Phase 29 Pre-OS Canonical Measurement Law]]
+  ├── implementation/audit/phases-20-29
+  │   └── [[file:../docs/IMPLEMENTATION-AUDIT-PHASES-20-29.md][Implementation Audit Phases 20-29]]
+  ├── osi/projection/integration-law
+  │   └── [[file:PHASE-30-OSI-PROJECTION-INTEGRATION-LAW.org][Phase 30 OSI Projection Integration Law]]
+  ├── foundation/audit/pre-os-osi
+  │   └── [[file:../docs/FOUNDATION-AUDIT-PRE-OS-OSI.md][Foundation Audit Pre-OS OSI]]
+  ├── macros/rewrites_to/pre-lisp
+  │   └── [[file:L8-macros.org::dot-expansion]]
+  ├── adapters/adapts_to/AST
+  │   └── [[file:L9-adapters.org::tree-sitter]]
+  └── omicron/controls/execution
+      └── [[file:L5-omicron.org::mode-selection]]
+#+END_EXAMPLE
+
+** Implementation Notes
+- This layer is responsible for the structure of the documentation itself — MUST accurately reflect the system
+- It creates links between nodes (e.g., from a concept in one file to another) — MUST maintain referential integrity
+- It does not alter the content of the nodes, only how they are connected — MUST NOT modify node content
+- The example shows a hierarchical organization of concepts by layer and topic — SHOULD follow logical grouping
+- Each leaf node is a link to a specific point in another Org file (using Org mode links) — MUST be valid links
