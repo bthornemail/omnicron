@@ -854,3 +854,42 @@ foundation-proof: full-test
 clean:
 	rm -rf $(BUILD_DIR) $(RISCV_BUILD_DIR)
 	rm -f tests/roundtrip.tmp tests/roundtrip.blob tests/roundtrip.receipt tests/roundtrip.decoded tests/map.tmp
+
+# -------------------------------------------------------------------------
+# Omnicron Layer 3 source-to-artifact meta-compilation
+# -------------------------------------------------------------------------
+
+OMNICRON_SRC_PORT := ../omnicron-port
+OMNICRON_SRC_LISP := ../omnicron-lisp
+OMNICRON_SRC_ISA := ../omnicron-isa
+OMNICRON_SRC_CANON := ../omnicron-canon
+OMNICRON_TARGET_DIR := ../omnicron-epistemic-model
+OMNICRON_TARGET_OMI := $(OMNICRON_TARGET_DIR)/.omi
+OMNICRON_META_BUILD := $(BUILD_DIR)/omnicron-meta-compile
+
+.PHONY: meta-compile meta-verify meta-clean
+
+$(OMNICRON_META_BUILD): src/omnicron_core.c | $(BUILD_DIR)
+	$(CC) -std=c99 -Wall -Wextra -Werror -O3 \
+		-I$(OMNICRON_SRC_PORT)/include \
+		-I$(OMNICRON_SRC_LISP)/include \
+		-I$(OMNICRON_SRC_ISA)/include \
+		-I$(OMNICRON_SRC_CANON)/include \
+		$< -o $@
+
+meta-compile: $(OMNICRON_META_BUILD)
+	@echo "--- EXECUTING OMNICRON SOURCE-TO-ARTIFACT META-COMPILATION ---"
+	@$(OMNICRON_META_BUILD) $(OMNICRON_TARGET_OMI)
+	@printf '%s\n' '.omi/' > $(OMNICRON_TARGET_DIR)/.gitignore
+	@echo "--- META-COMPILATION COMPLETE: FLAT .omi/ REGISTRY EMITTED ---"
+
+meta-verify:
+	@test -d $(OMNICRON_TARGET_OMI)
+	@test "$$(find $(OMNICRON_TARGET_OMI) -mindepth 1 -maxdepth 1 -type f | wc -l)" -eq 21
+	@test "$$(find $(OMNICRON_TARGET_OMI) -mindepth 1 -type d | wc -l)" -eq 0
+	@grep -R "control_envelope=FF 00 1C 1D 1E 1F 20 FF" $(OMNICRON_TARGET_OMI) >/dev/null
+	@! grep -R "accepted=1\|validated=1\|receipted=1" $(OMNICRON_TARGET_OMI) >/dev/null
+	@echo "omnicron meta-verify passed: 21 flat artifacts, zero authority elevation"
+
+meta-clean:
+	rm -rf $(OMNICRON_TARGET_OMI)
